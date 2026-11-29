@@ -167,5 +167,6 @@
     github-cli
     helix
     musescore
+    spotify
   ];
 }
