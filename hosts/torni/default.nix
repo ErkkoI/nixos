@@ -168,5 +168,7 @@
     helix
     musescore
     spotify
+    wineWow64Packages.stable
+    winetricks
   ];
 }
