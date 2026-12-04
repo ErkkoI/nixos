@@ -25,7 +25,9 @@
     "net.ipv4.conf.all.send_redirects" = 0;
     "net.ipv4.conf.default.send_redirects" = 0;
   };
-  services.journald.extraConfig = "SystemMaxUse=200M";
+  services.journald.settings.Journal = {
+    SystemMaxUse = "200M";
+  };
   system.autoUpgrade = {
     enable = true;
     # Disable adding the --upgrade flag. Not used with flakes.
