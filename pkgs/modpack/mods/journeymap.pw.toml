@@ -1,13 +1,13 @@
 name = "JourneyMap"
-filename = "journeymap-fabric-26.3-6.0.10.jar"
+filename = "journeymap-fabric-26.3-6.0.11.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/2zmj8ela/journeymap-fabric-26.3-6.0.10.jar"
-hash-format = "sha256"
-hash = "9bc9395f481d0bcb65d69aed23749120e7ccd287805bae96beefbc0efdafd56c"
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/IDrgcxOq/journeymap-fabric-26.3-6.0.11.jar"
+hash-format = "sha512"
+hash = "74178b998b202cb0bc40850f0b951d14bdc2ee79636e6f68bffa01307b34f4d3eb6a77136cf366bf4137658af25e40e95133d636c1c3aae08bb4d34311245f77"
 
 [update]
 [update.modrinth]
 mod-id = "lfHFW1mp"
-version = "2zmj8ela"
+version = "IDrgcxOq"

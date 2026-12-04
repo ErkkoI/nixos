@@ -170,5 +170,8 @@
     spotify
     wineWow64Packages.stable
     winetricks
+    (pkgs.prismlauncher.override {
+      jdks = [ pkgs.jdk25 ];
+    })
   ];
 }

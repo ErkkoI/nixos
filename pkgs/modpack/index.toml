@@ -6,7 +6,7 @@ hash = "bffbc48c874a5a5f44be01811f233e2c7ea6f78e3c26e7f99bcb46d4b1c346ec"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "bb5eeb576062157a8806b2b9ebd6af2aab9052c75125ea5a9c9b35cbf60aed0a"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
@@ -21,12 +21,12 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "5980986edaf031fc9ab30b8732ad23d427c104115d1e041854a1026ee827f0c1"
+hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "79de372a05dde6ee4f23ced936835dbd9d43b64ba61ae1990cb0e59dce460e6a"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
@@ -41,22 +41,22 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "742b12928fa5f288671d113e7aa3bf18d83219f7e064964b84f61050f314df2e"
+hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
 metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "4509f9ba5ee3475637621ee5a5c90d197fe664068e5d1b45d185e524d2298b92"
+hash = "122f309d7d74d3a799595b9697d2c832dc86f1a1ec39cd07a1490ec50887af2d"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "b44f3ab71e52f1aaae97cf8644f2316042de8b7777d6b6794567c8c7d220bd2b"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "4e688181cb533c4d7921cb411db3e3bb0bf0e0abfd180bf4d66af6f044bb0d7a"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
 metafile = true
 
 [[files]]

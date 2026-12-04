@@ -22,7 +22,7 @@
 
   environment.systemPackages = with pkgs; [
     btop
-    fastfetch
+    fetch
   ];
 
   system.stateVersion = "26.05";
