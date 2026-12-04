@@ -12,6 +12,7 @@ in
 
   services.opencloud = {
     enable = true;
+    package = pkgs.opencloud-production;
     port = 9200;
     url = "https://cloud.erkkoihalainen.fi";
     address = "127.0.0.1";
