@@ -171,7 +171,8 @@
     wineWow64Packages.stable
     winetricks
     (pkgs.prismlauncher.override {
-      jdks = [ pkgs.jdk25 ];
+      jdks = [ jdk25 ];
     })
+    qemu_kvm
   ];
 }
