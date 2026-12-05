@@ -61,9 +61,8 @@
     };
   };
   users.users.erkkoi.openssh.authorizedKeys.keys = [
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBPsGRR6hn6KG6/qlGejQXeP2pAe811qJFuEoMFdznNv"
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIqwBPCqs921XN4mRHfJDy64x47t6n0SXoSDaPFlWnGH"
     "ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBEdNkOagHJYVVOxye5k/X4r4Zdmvrp3VCV5qKqZ9BPie0c1noDFbpWGuD9VV0FgapSoHop2TODsbZ294NoKrNMcYBamwN9t15kc6hpqfuAC56yJ0/q7Aqe14dXiGHQi3Dw== erkkoi@torni"
+    "ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBBaH2tcnoKW3m++0u6DWE4Uwt6QTg+avgjiMEC2vvvCtADH5TPD1Ehr8LgV/dRPg8yFcOSyCIUeOEu24HRm3PmMT2n2L1VWCKI4Q2Id11jF9f3M4F5Ymklw1qWTdwCdCvA== root@localhost"
   ];
   # erkkoi has no UNIX password on pannu (SSH key-only auth).
   security.sudo.wheelNeedsPassword = false;
