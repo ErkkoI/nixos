@@ -28,11 +28,13 @@ in
         {
           name = "torni";
           publicKey = "B09fJo5U1Bcead+4gDtha8eHwuA30Mz//Wktblv4BxQ=";
+          presharedKeyFile = "/var/lib/secrets/wireguard-wg0-torni.psk";
           allowedIPs = [ "10.100.0.2/32" ];
         }
         {
           name = "iphone";
           publicKey = "P/iCtwuTjQenIZ9xvDh9HCC6HV/V8dZwfVHhiFrf23M=";
+          presharedKeyFile = "/var/lib/secrets/wireguard-wg0-iphone.psk";
           allowedIPs = [ "10.100.0.3/32" ];
         }
       ];

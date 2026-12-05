@@ -25,6 +25,7 @@ in
         {
           name = "pannu";
           publicKey = "2WcN9V0RRjvSKVnRyMSgY/7+LaYPYBQc9rIt0flwwkk=";
+          presharedKeyFile = "/var/lib/secrets/wireguard-wg0-pannu.psk";
           endpoint = "erkkoihalainen.fi:51820";
           allowedIPs = [ "10.100.0.0/24" ];
           # Keep the NAT mapping alive so peers (like iOS) can initiate
