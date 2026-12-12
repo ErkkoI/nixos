@@ -5,17 +5,18 @@ Guide for agents working in this NixOS flake repository (`/home/erkkoi/nixos`).
 ## Repository Layout
 
 - `flake.nix` / `flake.lock` — Flake entry point (`x86_64-linux`).
-  - `nixpkgs` (`nixos-26.05`) backs `pannu` and the default devShell.
+  - `nixpkgs` (`nixos-26.11`) backs `pannu` and the default devShell.
   - `nixpkgs-unstable` backs `torni`.
   - Other inputs: `disko`, `nix-minecraft`.
 - `hosts/common.nix` — Shared config for all hosts: flakes enabled, `auto-optimise-store`, user `erkkoi` (`wheel`), `security.sudo.execWheelOnly`, weekly Btrfs scrub, `system.stateVersion = "26.05"`.
-- `hosts/pannu/` — Public QEMU VPS (`nixos-26.05`, UTC):
+- `hosts/pannu/` — Public QEMU VPS (`nixos-26.11`, UTC):
   - `default.nix` — `system.autoUpgrade` from `github:erkkoi/nixos#pannu` (daily `03:00` UTC, `allowReboot = true` in `01:00–05:00`), SSH key-only auth (`erkkoi`, no UNIX password, passwordless `sudo`), `nix.settings.max-jobs = 1`, `zswap`.
   - `caddy.nix`, `opencloud.nix`, `minecraft.nix` — Hosted services.
   - `wireguard.nix` — WireGuard hub (`wg0`, `10.100.0.1/24`, UDP `51820`), `nftables` forwarding restricted strictly to `iPhone (10.100.0.3) -> torni (10.100.0.2):3773`.
   - `disk-config.nix` — Disko layout.
 - `hosts/torni/` — Personal desktop workstation (`nixos-unstable`, `Europe/Helsinki`):
-  - `default.nix` — Plasma 6, NVIDIA (`legacy_580`), Steam, hardened Firefox policies, password-required `sudo`, `antigravity-cli`, manual rebuilds.
+  - `default.nix` — Plasma 6, NVIDIA (`legacy_580`), Steam, hardened Firefox policies, password-required `sudo`, `antigravity-cli`, `security.rtkit`, `journald` size cap (`500M`).
+  - `auto-upgrade.nix` — `system.autoUpgrade` from `github:erkkoi/nixos#torni` (daily, `operation = "boot"`, `allowReboot = false`, idle CPU/IO scheduling) with desktop notification when a new generation is staged.
   - `t3code-nightly.nix` / `t3code-nightly.svg` — Enables `programs.appimage` (`binfmt = true`) and provides a declarative `t3code-nightly` launcher + desktop entry that bootstraps the official nightly AppImage into `~/.local/share/t3code-nightly/` on first run (verifying SHA-512 from `nightly-linux.yml`) and relies on in-app auto-updates afterward. Set `T3CODE_FORCE_DOWNLOAD=1` to force a fresh download.
   - `wireguard.nix` — WireGuard peer (`10.100.0.2/24`, unmanaged by NetworkManager) allowing TCP `3773` only from `10.100.0.3`.
   - `disk-config.nix`, `hardware-configuration.nix` — Disko and hardware config.

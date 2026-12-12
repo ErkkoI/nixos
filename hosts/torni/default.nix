@@ -49,8 +49,12 @@
     loader.systemd-boot = {
       enable = true;
       editor = false;
-      configurationLimit = 10;
+      configurationLimit = 6;
     };
+  };
+  security.rtkit.enable = true;
+  services.journald.settings.Journal = {
+    SystemMaxUse = "500M";
   };
   networking = {
     hostName = "torni";

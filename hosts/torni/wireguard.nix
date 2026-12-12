@@ -20,8 +20,6 @@ in
       ips = [ "10.100.0.2/24" ];
       inherit privateKeyFile;
       peers = [
-        # Uncomment and fill in pannu's public key after bootstrapping pannu,
-        # then rebuild torni.
         {
           name = "pannu";
           publicKey = "2WcN9V0RRjvSKVnRyMSgY/7+LaYPYBQc9rIt0flwwkk=";
