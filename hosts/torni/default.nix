@@ -65,6 +65,8 @@
   };
   programs.ssh = {
     startAgent = true;
+    enableAskPassword = true;
+    askPassword = "${pkgs.kdePackages.ksshaskpass}/bin/ksshaskpass";
     knownHosts."erkkoihalainen.fi".publicKey =
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIm93qernemJYeypgIbqxVzYY2ki9FH57L2rL2K5qa6L";
   };
