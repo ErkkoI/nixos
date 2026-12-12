@@ -63,8 +63,11 @@
       wifi.powersave = false;
     };
   };
-  programs.ssh.knownHosts."erkkoihalainen.fi".publicKey =
+  programs.ssh = {
+    startAgent = true;
+    knownHosts."erkkoihalainen.fi".publicKey =
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIm93qernemJYeypgIbqxVzYY2ki9FH57L2rL2K5qa6L";
+  };
   nix.gc = {
     automatic = true;
     dates = "weekly";
