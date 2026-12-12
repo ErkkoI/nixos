@@ -4,10 +4,18 @@ let
 in
 {
   services.caddy = {
-    virtualHosts."cloud.erkkoihalainen.fi".extraConfig = ''
-      header Strict-Transport-Security "max-age=31536000; includeSubDomains"
-      reverse_proxy 127.0.0.1:9200
-    '';
+    virtualHosts."cloud.erkkoihalainen.fi" = {
+      logFormat = ''
+        output file /var/log/caddy/access-cloud.erkkoihalainen.fi.log {
+          roll_size 10MiB
+          roll_keep 3
+        }
+      '';
+      extraConfig = ''
+        header Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        reverse_proxy 127.0.0.1:9200
+      '';
+    };
   };
 
   services.opencloud = {

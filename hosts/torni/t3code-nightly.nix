@@ -39,7 +39,7 @@ let
           | .browser_download_url
         ' <<< "$release_json")
 
-        yml_url=$(jq -r --arg tag "$tag" '
+        yml_url=$(jq -er --arg tag "$tag" '
           .[] | select(.tag_name == $tag)
           | .assets[] | select(.name == "nightly-linux.yml")
           | .browser_download_url
@@ -53,16 +53,17 @@ let
 
         curl -fL --progress-bar -o "$tmp" "$asset_url"
 
-        if [ -n "$yml_url" ]; then
-          expected_sha512=$(curl -fsSL "$yml_url" | sed -n 's/^sha512:[[:space:]]*//p' | tail -n1 | tr -d '\r')
-          if [ -n "$expected_sha512" ]; then
-            actual_sha512=$(openssl dgst -sha512 -binary "$tmp" | base64 -w0)
-            if [ "$actual_sha512" != "$expected_sha512" ]; then
-              notify "T3 Code (Nightly) download failed" "SHA-512 checksum mismatch for $tag"
-              echo "SHA-512 mismatch for $tag: expected $expected_sha512, got $actual_sha512" >&2
-              exit 1
-            fi
-          fi
+        expected_sha512=$(curl -fsSL "$yml_url" | sed -n 's/^sha512:[[:space:]]*//p' | tail -n1 | tr -d '\r')
+        if [ -z "$expected_sha512" ]; then
+          notify "T3 Code (Nightly) download failed" "Missing SHA-512 checksum in nightly-linux.yml for $tag"
+          echo "Missing SHA-512 checksum in nightly-linux.yml for $tag" >&2
+          exit 1
+        fi
+        actual_sha512=$(openssl dgst -sha512 -binary "$tmp" | base64 -w0)
+        if [ "$actual_sha512" != "$expected_sha512" ]; then
+          notify "T3 Code (Nightly) download failed" "SHA-512 checksum mismatch for $tag"
+          echo "SHA-512 mismatch for $tag: expected $expected_sha512, got $actual_sha512" >&2
+          exit 1
         fi
 
         chmod +x "$tmp"
