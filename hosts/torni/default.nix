@@ -174,5 +174,6 @@
       jdks = [ jdk25 ];
     })
     qemu_kvm
+    telegram-desktop
   ];
 }
