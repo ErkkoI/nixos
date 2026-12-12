@@ -68,7 +68,7 @@
     enableAskPassword = true;
     askPassword = "${pkgs.kdePackages.ksshaskpass}/bin/ksshaskpass";
     knownHosts."erkkoihalainen.fi".publicKey =
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIm93qernemJYeypgIbqxVzYY2ki9FH57L2rL2K5qa6L";
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIm93qernemJYeypgIbqxVzYY2ki9FH57L2rL2K5qa6L";
   };
   nix.gc = {
     automatic = true;
@@ -167,6 +167,22 @@
   };
   programs.git = {
     enable = true;
+  };
+  environment.etc = {
+    "xdg/autostart/org.keepassxc.KeePassXC.desktop".source =
+      "${pkgs.keepassxc}/share/applications/org.keepassxc.KeePassXC.desktop";
+    "xdg/autostart/opencloud.desktop".text = ''
+      [Desktop Entry]
+      Name=OpenCloud Desktop
+      GenericName=File Synchronizer
+      Exec=${pkgs.opencloud-desktop}/bin/opencloud
+      Terminal=false
+      Icon=opencloud
+      Categories=Network;
+      Type=Application
+      StartupNotify=false
+      X-GNOME-Autostart-Delay=10
+    '';
   };
   environment.systemPackages = with pkgs; [
     antigravity-cli
