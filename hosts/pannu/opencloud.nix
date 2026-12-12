@@ -61,5 +61,12 @@ in
   systemd.services.opencloud = {
     requires = [ "opencloud-init-config.service" ];
     after = [ "opencloud-init-config.service" ];
+    serviceConfig = {
+      CapabilityBoundingSet = "";
+      ProtectClock = true;
+      ProtectHostname = true;
+      ProtectProc = "invisible";
+      UMask = "0077";
+    };
   };
 }

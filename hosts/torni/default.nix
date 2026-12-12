@@ -52,7 +52,10 @@
       configurationLimit = 6;
     };
   };
-  security.rtkit.enable = true;
+  security = {
+    allowSimultaneousMultithreading = false;
+    rtkit.enable = true;
+  };
   services.journald.settings.Journal = {
     SystemMaxUse = "500M";
   };

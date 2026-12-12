@@ -40,7 +40,9 @@
   services.openssh = {
     enable = true;
     openFirewall = true;
+    authorizedKeysInHomedir = false;
     settings = {
+      AuthenticationMethods = "publickey";
       PasswordAuthentication = false;
       KbdInteractiveAuthentication = false;
       PermitRootLogin = "no";
@@ -48,6 +50,7 @@
       DisableForwarding = true;
       LoginGraceTime = 30;
       MaxAuthTries = 3;
+      PerSourceMaxStartups = 2;
       PerSourcePenalties = "crash:3600s authfail:3600s invaliduser:3600s grace-exceeded:3600s max:86400s";
     };
   };
