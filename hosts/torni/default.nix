@@ -188,19 +188,15 @@
     '';
   };
   environment.systemPackages = with pkgs; [
-    antigravity-cli
     keepassxc
     opencloud-desktop
     github-cli
     helix
     musescore
     spotify
-    wineWow64Packages.stable
-    winetricks
     (pkgs.prismlauncher.override {
       jdks = [ jdk25 ];
     })
-    qemu_kvm
     telegram-desktop
   ];
 }
