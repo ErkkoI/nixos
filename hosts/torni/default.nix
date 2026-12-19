@@ -73,6 +73,7 @@
     knownHosts."erkkoihalainen.fi".publicKey =
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIm93qernemJYeypgIbqxVzYY2ki9FH57L2rL2K5qa6L";
   };
+  programs.nix-ld.enable = true;
   nix.gc = {
     automatic = true;
     dates = "weekly";
