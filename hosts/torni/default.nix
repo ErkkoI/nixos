@@ -80,13 +80,13 @@
       mesa
       libxkbcommon
       wayland
-      xorg.libX11
-      xorg.libXext
-      xorg.libXrandr
-      xorg.libXcursor
-      xorg.libXi
-      xorg.libXinerama
-      xorg.libXScrnSaver
+      libx11
+      libxext
+      libxrandr
+      libxcursor
+      libxi
+      libxinerama
+      libxscrnsaver
     ];
   };
   nix.gc = {
