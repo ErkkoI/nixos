@@ -73,7 +73,22 @@
     knownHosts."erkkoihalainen.fi".publicKey =
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIm93qernemJYeypgIbqxVzYY2ki9FH57L2rL2K5qa6L";
   };
-  programs.nix-ld.enable = true;
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [
+      libGL
+      mesa
+      libxkbcommon
+      wayland
+      xorg.libX11
+      xorg.libXext
+      xorg.libXrandr
+      xorg.libXcursor
+      xorg.libXi
+      xorg.libXinerama
+      xorg.libXScrnSaver
+    ];
+  };
   nix.gc = {
     automatic = true;
     dates = "weekly";
