@@ -76,17 +76,7 @@
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
-      libGL
-      mesa
-      libxkbcommon
       wayland
-      libx11
-      libxext
-      libxrandr
-      libxcursor
-      libxi
-      libxinerama
-      libxscrnsaver
     ];
   };
   nix.gc = {
