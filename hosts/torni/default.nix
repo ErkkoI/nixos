@@ -51,6 +51,9 @@
       editor = false;
       configurationLimit = 6;
     };
+    extraModprobeConfig = ''
+      options rtw88_core disable_lps_deep=1
+    '';
   };
   security = {
     allowSimultaneousMultithreading = false;
