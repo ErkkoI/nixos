@@ -1,4 +1,5 @@
 {
+  config,
   pkgs,
   lib,
   ...
@@ -51,10 +52,11 @@
       editor = false;
       configurationLimit = 6;
     };
+    extraModulePackages = [ config.boot.kernelPackages.rtw88 ];
+    blacklistedKernelModules = [ "rtw88_8812au" ];
     extraModprobeConfig = ''
       options cfg80211 ieee80211_regdom=FI
-      options rtw88_core disable_lps_deep=1 support_bf=0
-      options rtw88_usb switch_usb_mode=0
+      options rtw_core disable_lps_deep=1
     '';
   };
   security = {
