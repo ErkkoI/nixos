@@ -52,7 +52,9 @@
       configurationLimit = 6;
     };
     extraModprobeConfig = ''
-      options rtw88_core disable_lps_deep=1
+      options cfg80211 ieee80211_regdom=FI
+      options rtw88_core disable_lps_deep=1 support_bf=0
+      options rtw88_usb switch_usb_mode=0
     '';
   };
   security = {
