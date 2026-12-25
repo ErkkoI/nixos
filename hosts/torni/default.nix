@@ -1,5 +1,4 @@
 {
-  config,
   pkgs,
   lib,
   ...
@@ -52,11 +51,10 @@
       editor = false;
       configurationLimit = 6;
     };
-    extraModulePackages = [ config.boot.kernelPackages.rtw88 ];
-    blacklistedKernelModules = [ "rtw88_8812au" ];
+    kernelPackages = pkgs.linuxPackages_latest;
     extraModprobeConfig = ''
       options cfg80211 ieee80211_regdom=FI
-      options rtw_core disable_lps_deep=1
+      options rtw88_core disable_lps_deep=1
     '';
   };
   security = {
