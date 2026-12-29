@@ -45,11 +45,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798437046,
-        "narHash": "sha256-LwqurerrRfsvg0jkXZnqSur5nJmWL5G/uLw5jsJb09A=",
+        "lastModified": 1798526987,
+        "narHash": "sha256-f2pm9ZPRhLACP121PNC2YF4cwmlk/v0snZMuHQ2Yccc=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "87ff02a3ec99fdbe02ffd23eaeaec8286daff154",
+        "rev": "34fdd8abca01d01df3d2049a95fce56f5e8821ef",
         "type": "github"
       },
       "original": {
@@ -60,11 +60,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798352418,
-        "narHash": "sha256-ZZI40bYIc4BuVMagv0r8nLzPBWUUTBWz1ezHqzHd51Q=",
-        "rev": "6aa7b2cef3e53e8098d6f01a7dc8f54b350f4957",
+        "lastModified": 1798433153,
+        "narHash": "sha256-Do8MwjGn8/5XFT3a3Co7Oea+8pkQfCA1z5Cq3mIiYec=",
+        "rev": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3765.6aa7b2cef3e5/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3810.c0e0185d28c3/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
